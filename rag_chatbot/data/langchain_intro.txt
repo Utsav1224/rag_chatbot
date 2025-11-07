@@ -1,0 +1,1 @@
+LangChain is a framework for developing applications powered by language models. It helps with connecting LLMs to external data sources and managing workflows for retrieval, reasoning, and tool use.
